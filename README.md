@@ -10,7 +10,7 @@
 [Guides](https://wacrm.tech/blog)
 
 <p align="center">
-  <a href="https://www.hostinger.com/web-apps-hosting?REFERRALCODE=WACRMHOST">
+  <a href="https://www.hostinger.com/web-apps-hosting?REFERRALCODE=NX1INTECH2KP">
     <img src="./.github/assets/hostinger-deploy.png" alt="Ship your Node.js app in one click — Deploy to Hostinger" width="900">
   </a>
 </p>
